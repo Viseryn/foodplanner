@@ -1,0 +1,12 @@
+.git
+.junie
+api/vendor
+api/var
+api/data
+api/public/img
+api/.env.local
+api/.env.*.local
+client/node_modules
+client/dist
+client/.env.local
+client/.env.*.local
